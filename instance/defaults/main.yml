@@ -1,0 +1,6 @@
+---
+# defaults file for instance
+type: t2.micro
+region: eu-west-2
+key_name: ansible_Aws
+
